@@ -204,5 +204,11 @@ with `--json` output and exit codes, and the same notes for cmd and PowerShell.
   `superfastimageview-cli` gets image `info` (size, format, metadata), and can `convert`,
   `resize` (e.g. `--max 1568` for a model's vision input), `rotate` (lossless JPEG), `flip`,
   `strip` metadata and `compress` to a target size, with `--dry-run`.
+- **[superfastcsv](https://github.com/darshan5/superfastcsv)**: a CSV editor that opens files
+  with millions of rows quickly. `superfastcsv-cli` reads and edits CSV files from a script:
+  `headers`, `rows` with `--where "age>=30"` filters and JSON output, `get`, `search`, `stats` and
+  `unique`; in-place edits (`set`, `insert-rows`, `delete-rows`, insert, delete, rename and move
+  columns, `replace`) with `--dry-run`, which keep the file's delimiter, quoting and encoding; and
+  `sort`, `dedupe` and `convert`. Columns can be named by their header.
 
 License: [MIT](LICENSE).
